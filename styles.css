@@ -1,0 +1,25 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* vertical centring */
+    align-items: center;     /* horizontal centring */
+    height: 100%;
+}
+
+section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#numbers span {
+    font-size: 8rem; /* HUGE numbers */
+    width: 100px;    /* bigger box so they fit */
+    text-align: center;
+}
